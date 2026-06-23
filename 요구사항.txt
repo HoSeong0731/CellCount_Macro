@@ -1,0 +1,22 @@
+Tiff file[현미경 분석 파일]을 이미 ROI 세팅을 완료(image cut 완료)
+-> Image 전체 부위 분석하면 됨.
+-> 파일 channel인 형광 channel이 3개임
+
+1. BRDU -> 647 (red)
+2. DCX -> 488 (green)
+3. DAPI -> blue 
+
+
+-> 내가 보고 싶은건 채널 1과 2가 둘다 positive인 cell을 count 하는 것임.
+
+요구사항
+- positive를 area가 아닌 positive cell의 개수로 계산해야함. (channel 1과 2를 만족하는 cell count)
+- 사진을 여러장을 넣었을때, result팝업에 나왔으면 좋겠는 항목들
+1. channel 1를 만족하는 cell count
+2. channel 2을 만족하는 cell count
+3. channel 1과 2을 만족하는 cell count
+
+--
+
+
+처음에 threshold min, max를 세팅하면 이후에는 동일한 기준으로 나오게끔 코드를 수정
